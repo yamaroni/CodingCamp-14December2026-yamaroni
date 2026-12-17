@@ -1,0 +1,68 @@
+/* ===== CSS CUSTOM PROPERTIES ===== */
+:root {
+  --bg-page:        #0f172a;  /* dark navy background */
+  --bg-card:        #1e293b;  /* card surface */
+  --bg-card-hover:  #273449;  /* subtle hover lift */
+  --accent:         #6366f1;  /* indigo accent (buttons, links) */
+  --accent-hover:   #4f46e5;
+  --text-primary:   #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted:     #64748b;
+  --success:        #22c55e;  /* done-task checkmark */
+  --danger:         #ef4444;  /* delete buttons */
+  --border:         #334155;
+
+  --font-base: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-size-base: 16px;
+}
+
+/* ===== MINIMAL RESET ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--font-size-base);
+  -webkit-text-size-adjust: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font: inherit;
+}
+
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===== BASE BODY STYLES ===== */
+body {
+  font-family: var(--font-base);
+  font-size: var(--font-size-base);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+}

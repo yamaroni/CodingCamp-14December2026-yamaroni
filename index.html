@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <main class="dashboard-grid">
+
+      <!-- Greeting / Clock -->
+      <section class="card section-clock" aria-label="Greeting and clock">
+        <p id="greeting"></p>
+        <h1 id="clock" aria-live="polite"></h1>
+        <p id="date"></p>
+      </section>
+
+      <!-- Focus Timer -->
+      <section class="card section-timer" aria-label="Focus timer">
+        <h2>Focus Timer</h2>
+        <div class="timer-ring" aria-hidden="true">
+          <time id="timer-display">25:00</time>
+        </div>
+        <div class="timer-controls">
+          <button id="btn-start" type="button">Start</button>
+          <button id="btn-stop" type="button" disabled>Stop</button>
+          <button id="btn-reset" type="button">Reset</button>
+        </div>
+        <p id="timer-status" aria-live="polite"></p>
+      </section>
+
+      <!-- To-Do List -->
+      <section class="card section-todo" aria-label="To-do list">
+        <h2>To-Do List</h2>
+        <div class="todo-form">
+          <label for="task-input" class="visually-hidden">New task</label>
+          <input
+            id="task-input"
+            type="text"
+            placeholder="Add a new task…"
+            autocomplete="off"
+          />
+          <button id="btn-add-task" type="button">Add</button>
+        </div>
+        <ul id="task-list" aria-label="Tasks"></ul>
+      </section>
+
+      <!-- Quick Links -->
+      <section class="card section-links" aria-label="Quick links">
+        <h2>Quick Links</h2>
+        <div class="links-form">
+          <label for="link-name" class="visually-hidden">Link name</label>
+          <input
+            id="link-name"
+            type="text"
+            placeholder="Name"
+            autocomplete="off"
+          />
+          <label for="link-url" class="visually-hidden">Link URL</label>
+          <input
+            id="link-url"
+            type="url"
+            placeholder="https://example.com"
+            autocomplete="off"
+          />
+          <button id="btn-add-link" type="button">Add Link</button>
+        </div>
+        <div id="links-list" aria-label="Saved links"></div>
+      </section>
+
+    </main>
+  </body>
+</html>

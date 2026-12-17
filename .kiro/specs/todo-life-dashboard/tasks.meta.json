@@ -1,0 +1,249 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1. Create `index.html` with semantic HTML5 boilerplate, `<link>` to `css/style.css`, and `<script defer>` pointing to `js/app.js`": [
+      {
+        "executionId": "64ed65bd-01b3-42ee-be87-a75ab55f9412",
+        "chatSessionId": "sess_885a2a5b-78dd-4b19-9181-c9226eedb11f",
+        "timestamp": 1797512818568
+      },
+      {
+        "executionId": "64ed65bd-01b3-42ee-be87-a75ab55f9412",
+        "chatSessionId": "sess_885a2a5b-78dd-4b19-9181-c9226eedb11f",
+        "timestamp": 1797512859456
+      }
+    ],
+    "1.2. Create `css/style.css` with the CSS custom-property colour palette defined on `:root` and a minimal reset": [
+      {
+        "executionId": "7684ac7b-47ec-4001-afb2-eb0181258c9f",
+        "chatSessionId": "sess_480737c1-f95a-446e-94fa-1f382f014846",
+        "timestamp": 1797512885079
+      },
+      {
+        "executionId": "7684ac7b-47ec-4001-afb2-eb0181258c9f",
+        "chatSessionId": "sess_480737c1-f95a-446e-94fa-1f382f014846",
+        "timestamp": 1797512917459
+      }
+    ],
+    "1.3. Create `js/app.js` with the six labelled section comments (`=== STORAGE MODULE ===`, `=== CLOCK MODULE ===`, `=== TIMER MODULE ===`, `=== TODO MODULE ===`, `=== LINKS MODULE ===`, `=== INIT ===`)": [
+      {
+        "executionId": "246d0c86-5104-4231-8c06-542499594e9c",
+        "chatSessionId": "sess_492ee569-b4b0-493c-8589-1ecef74c9894",
+        "timestamp": 1797512940865
+      },
+      {
+        "executionId": "246d0c86-5104-4231-8c06-542499594e9c",
+        "chatSessionId": "sess_492ee569-b4b0-493c-8589-1ecef74c9894",
+        "timestamp": 1797512962074
+      }
+    ],
+    "1. Set up project file structure": [
+      {
+        "executionId": "246d0c86-5104-4231-8c06-542499594e9c",
+        "chatSessionId": "sess_492ee569-b4b0-493c-8589-1ecef74c9894",
+        "timestamp": 1797512962100
+      }
+    ],
+    "2.1. Define `KEYS` constant with `TASKS: \"tld_tasks\"` and `LINKS: \"tld_links\"`": [
+      {
+        "executionId": "23f7cde4-915a-4a45-8fa2-2919a6e3801c",
+        "chatSessionId": "sess_bdf60163-2453-46d2-804e-b76d22ce36c9",
+        "timestamp": 1797513005974
+      },
+      {
+        "executionId": "23f7cde4-915a-4a45-8fa2-2919a6e3801c",
+        "chatSessionId": "sess_bdf60163-2453-46d2-804e-b76d22ce36c9",
+        "timestamp": 1797513027295
+      }
+    ],
+    "2.2. Implement `storageModule.get(key)` — `JSON.parse(localStorage.getItem(key))` in a `try/catch`, returning `[]` on any error": [
+      {
+        "executionId": "ec10ce10-1dd2-4ae4-a040-4d733fc42804",
+        "chatSessionId": "sess_6d681ee0-9c79-4d44-be94-154ccfdbfae4",
+        "timestamp": 1797513050629
+      },
+      {
+        "executionId": "ec10ce10-1dd2-4ae4-a040-4d733fc42804",
+        "chatSessionId": "sess_6d681ee0-9c79-4d44-be94-154ccfdbfae4",
+        "timestamp": 1797513079049
+      }
+    ],
+    "2.3. Implement `storageModule.set(key, value)` — `localStorage.setItem(key, JSON.stringify(value))` in a `try/catch`, silently swallowing errors": [
+      {
+        "executionId": "e9503659-815b-4854-81e3-71b487714a99",
+        "chatSessionId": "sess_7b13ec40-8f70-4ff7-880b-96c4202a9712",
+        "timestamp": 1797513100511
+      },
+      {
+        "executionId": "e9503659-815b-4854-81e3-71b487714a99",
+        "chatSessionId": "sess_7b13ec40-8f70-4ff7-880b-96c4202a9712",
+        "timestamp": 1797513120805
+      }
+    ],
+    "2. Implement Storage Module": [
+      {
+        "executionId": "e9503659-815b-4854-81e3-71b487714a99",
+        "chatSessionId": "sess_7b13ec40-8f70-4ff7-880b-96c4202a9712",
+        "timestamp": 1797513120908
+      }
+    ],
+    "3.1. Implement `clockModule.getGreeting(h)` mapping hours 5–11 → \"Good Morning ☀️\", 12–17 → \"Good Afternoon 🌤️\", 18–20 → \"Good Evening 🌆\", 21–23 and 0–4 → \"Good Night 🌙\"": [
+      {
+        "executionId": "d1862aa3-483d-41f0-bb4f-8af38dbfab20",
+        "chatSessionId": "sess_fffbba60-6cd1-4f11-b860-4f9341f6dd13",
+        "timestamp": 1797513145327
+      },
+      {
+        "executionId": "d1862aa3-483d-41f0-bb4f-8af38dbfab20",
+        "chatSessionId": "sess_fffbba60-6cd1-4f11-b860-4f9341f6dd13",
+        "timestamp": 1797513182118
+      }
+    ],
+    "3.2. Implement `clockModule.formatTime(d)` returning `HH:MM:SS` using zero-padded `String.padStart`": [
+      {
+        "executionId": "0e83ac18-4e2f-4088-bb70-467ab0550e75",
+        "chatSessionId": "sess_5e9f4ecc-903b-483e-8547-4791527751f1",
+        "timestamp": 1797513204721
+      },
+      {
+        "executionId": "0e83ac18-4e2f-4088-bb70-467ab0550e75",
+        "chatSessionId": "sess_5e9f4ecc-903b-483e-8547-4791527751f1",
+        "timestamp": 1797513226211
+      }
+    ],
+    "3.3. Implement `clockModule.formatDate(d)` returning the full weekday, month name, day, and year using `Intl.DateTimeFormat`": [
+      {
+        "executionId": "1bd90ee4-3543-4ef6-94c6-2d90435a4558",
+        "chatSessionId": "sess_ffa347de-4d3b-4545-afd0-6a5959628bd4",
+        "timestamp": 1797513247578
+      },
+      {
+        "executionId": "1bd90ee4-3543-4ef6-94c6-2d90435a4558",
+        "chatSessionId": "sess_ffa347de-4d3b-4545-afd0-6a5959628bd4",
+        "timestamp": 1797513267126
+      }
+    ],
+    "3.4. Implement `clockModule.tick()` — reads `new Date()`, calls `getGreeting`, `formatTime`, and `formatDate`, then sets `#greeting`, `#clock`, and `#date` `textContent`": [
+      {
+        "executionId": "ad1d4f55-210f-45b0-a8a7-698a0d6c0cb2",
+        "chatSessionId": "sess_484d7355-523b-4801-9c87-4815b7d7aeff",
+        "timestamp": 1797513290186
+      },
+      {
+        "executionId": "ad1d4f55-210f-45b0-a8a7-698a0d6c0cb2",
+        "chatSessionId": "sess_484d7355-523b-4801-9c87-4815b7d7aeff",
+        "timestamp": 1797513311565
+      }
+    ],
+    "3.5. Implement `clockModule.start()` — calls `tick()` once immediately, then `setInterval(tick, 1000)`": [
+      {
+        "executionId": "91e2fa69-f747-446b-9ff8-e666cd5acc7a",
+        "chatSessionId": "sess_bb51cf6d-6eda-4546-a63f-d8e24208f6df",
+        "timestamp": 1797513334371
+      },
+      {
+        "executionId": "91e2fa69-f747-446b-9ff8-e666cd5acc7a",
+        "chatSessionId": "sess_bb51cf6d-6eda-4546-a63f-d8e24208f6df",
+        "timestamp": 1797513355155
+      }
+    ],
+    "3.6. Add the Greeting/Clock section to `index.html`: `<section class=\"card section-clock\">` containing `#greeting`, `#clock`, `#date`": [
+      {
+        "executionId": "71ae5624-e097-4f4a-b3b8-974caa9dca17",
+        "chatSessionId": "sess_fee8798a-24f1-46f2-9dfa-e109cf7971a1",
+        "timestamp": 1797513378279
+      },
+      {
+        "executionId": "71ae5624-e097-4f4a-b3b8-974caa9dca17",
+        "chatSessionId": "sess_fee8798a-24f1-46f2-9dfa-e109cf7971a1",
+        "timestamp": 1797513397736
+      }
+    ],
+    "3. Implement Clock Module": [
+      {
+        "executionId": "71ae5624-e097-4f4a-b3b8-974caa9dca17",
+        "chatSessionId": "sess_fee8798a-24f1-46f2-9dfa-e109cf7971a1",
+        "timestamp": 1797513397842
+      }
+    ],
+    "4.1. Define `TOTAL_SECONDS = 1500`, `remaining`, and `intervalId` module-level variables; initialise `remaining = TOTAL_SECONDS`": [
+      {
+        "executionId": "a5c37da5-c587-4dd2-add8-6770046eb623",
+        "chatSessionId": "sess_bc988e15-95ea-4115-9b39-b47e7deb515e",
+        "timestamp": 1797513419043
+      },
+      {
+        "executionId": "a5c37da5-c587-4dd2-add8-6770046eb623",
+        "chatSessionId": "sess_bc988e15-95ea-4115-9b39-b47e7deb515e",
+        "timestamp": 1797513439889
+      }
+    ],
+    "4.2. Implement `timerModule.formatTime(s)` — zero-pads minutes and seconds to two digits": [
+      {
+        "executionId": "c2e554b1-ced3-4e88-a837-027fc002e277",
+        "chatSessionId": "sess_5a64bce3-3db5-448f-95d6-3148d3160bac",
+        "timestamp": 1797513464309
+      },
+      {
+        "executionId": "c2e554b1-ced3-4e88-a837-027fc002e277",
+        "chatSessionId": "sess_5a64bce3-3db5-448f-95d6-3148d3160bac",
+        "timestamp": 1797513501758
+      }
+    ],
+    "4.3. Implement `timerModule.updateDisplay()` — formats `remaining`, sets `#timer-display` textContent, and updates the `conic-gradient` CSS variable on the timer ring": [
+      {
+        "executionId": "8522edd9-2c1d-4081-ada0-344eeee28542",
+        "chatSessionId": "sess_c452d413-7eb6-4345-b14e-63afe9e6104c",
+        "timestamp": 1797513525216
+      },
+      {
+        "executionId": "8522edd9-2c1d-4081-ada0-344eeee28542",
+        "chatSessionId": "sess_c452d413-7eb6-4345-b14e-63afe9e6104c",
+        "timestamp": 1797513561127
+      }
+    ],
+    "4.4. Implement `timerModule.start()` — `setInterval(tick, 1000)`; disables `#btn-start`, enables `#btn-stop`": [
+      {
+        "executionId": "5b0e92ce-881c-45af-a68a-d88889772c31",
+        "chatSessionId": "sess_a302403d-66b6-41ce-a468-790a828d7015",
+        "timestamp": 1797513585383
+      },
+      {
+        "executionId": "5b0e92ce-881c-45af-a68a-d88889772c31",
+        "chatSessionId": "sess_a302403d-66b6-41ce-a468-790a828d7015",
+        "timestamp": 1797513621622
+      }
+    ],
+    "4.5. Implement `timerModule.stop()` — `clearInterval`; enables `#btn-start`, disables `#btn-stop`": [
+      {
+        "executionId": "88f3d4f9-3cac-4b72-b4c2-5b923c214b4f",
+        "chatSessionId": "sess_b714ad9b-8e82-4ee1-a92e-2026baa7f35a",
+        "timestamp": 1797513645617
+      },
+      {
+        "executionId": "88f3d4f9-3cac-4b72-b4c2-5b923c214b4f",
+        "chatSessionId": "sess_b714ad9b-8e82-4ee1-a92e-2026baa7f35a",
+        "timestamp": 1797513674632
+      }
+    ],
+    "4.6. Implement `timerModule.reset()` — calls `stop()`, sets `remaining = TOTAL_SECONDS`, calls `updateDisplay()`": [
+      {
+        "executionId": "f99025b3-2c04-477e-a73f-084be6049b46",
+        "chatSessionId": "sess_dfa91708-8ba2-458f-abd1-f87e6bd1777c",
+        "timestamp": 1797513697367
+      },
+      {
+        "executionId": "f99025b3-2c04-477e-a73f-084be6049b46",
+        "chatSessionId": "sess_dfa91708-8ba2-458f-abd1-f87e6bd1777c",
+        "timestamp": 1797513716863
+      }
+    ],
+    "4.7. Implement `timerModule.tick()` — decrements `remaining`, calls `updateDisplay()`; when `remaining === 0` calls `onComplete()`": [
+      {
+        "executionId": "7868926e-536c-4ca9-b35d-38badd635256",
+        "chatSessionId": "sess_5fbe75e0-dbf8-44ad-a162-df856afc87e8",
+        "timestamp": 1797513742912
+      }
+    ]
+  }
+}
